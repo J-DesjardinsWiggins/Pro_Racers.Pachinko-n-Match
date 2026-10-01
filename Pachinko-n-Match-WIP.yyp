@@ -22,6 +22,7 @@
   "name":"Pachinko-n-Match-WIP",
   "resources":[
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"background_temp","path":"sprites/background_temp/background_temp.yy",},},
     {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
   ],
   "resourceType":"GMProject",
