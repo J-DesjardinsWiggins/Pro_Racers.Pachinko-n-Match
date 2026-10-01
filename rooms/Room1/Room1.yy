@@ -87,8 +87,8 @@
   ],
   "name":"Room1",
   "parent":{
-    "name":"Pachinko-n-Match-WIP",
-    "path":"Pachinko-n-Match-WIP.yyp",
+    "name":"TEST",
+    "path":"TEST.yyp",
   },
   "parentRoom":null,
   "physicsSettings":{

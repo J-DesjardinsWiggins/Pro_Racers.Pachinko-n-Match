@@ -1,6 +1,6 @@
 {
   "$GMProject":"v1",
-  "%Name":"Pachinko-n-Match-WIP",
+  "%Name":"TEST",
   "AudioGroups":[
     {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
@@ -11,7 +11,6 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Objects_P","folderPath":"folders/Objects_P.yy","name":"Objects_P","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
@@ -21,7 +20,7 @@
   "MetaData":{
     "IDEVersion":"2026.0.0.16",
   },
-  "name":"Pachinko-n-Match-WIP",
+  "name":"TEST",
   "resources":[
     {"id":{"name":"Orb","path":"objects/Orb/Orb.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},

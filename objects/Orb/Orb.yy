@@ -8,8 +8,8 @@
   "name":"Orb",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects_P",
-    "path":"folders/Objects_P.yy",
+    "name":"Objects",
+    "path":"folders/Objects.yy",
   },
   "parentObjectId":null,
   "persistent":false,
