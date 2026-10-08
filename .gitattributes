@@ -1,5 +1,9 @@
-# Ignore .yy files for language statistics
+# Treat GameMaker resource files as JSON/Data and hide them from diffs if desired
 *.yy linguist-generated=true
+*.yyp linguist-generated=true
+
+# Ensure GML files are recognized as code
+*.gml linguist-language=GameMaker-Language
  
 # force LF for metadata files for merge simplicity
 *.gml text eol=lf
