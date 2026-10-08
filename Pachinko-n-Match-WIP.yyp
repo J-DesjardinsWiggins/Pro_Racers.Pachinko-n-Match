@@ -1,6 +1,6 @@
 {
   "$GMProject":"v1",
-  "%Name":"TEST",
+  "%Name":"Pachinko-n-Match-WIP",
   "AudioGroups":[
     {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
@@ -20,11 +20,15 @@
   "MetaData":{
     "IDEVersion":"2026.0.0.16",
   },
-  "name":"TEST",
+  "name":"Pachinko-n-Match-WIP",
   "resources":[
+    {"id":{"name":"Ball","path":"objects/Ball/Ball.yy",},},
+    {"id":{"name":"Cannon","path":"objects/Cannon/Cannon.yy",},},
     {"id":{"name":"Orb","path":"objects/Orb/Orb.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"background_temp","path":"sprites/background_temp/background_temp.yy",},},
+    {"id":{"name":"ball_s","path":"sprites/ball_s/ball_s.yy",},},
+    {"id":{"name":"cannon_s","path":"sprites/cannon_s/cannon_s.yy",},},
     {"id":{"name":"orb_s","path":"sprites/orb_s/orb_s.yy",},},
     {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
   ],
