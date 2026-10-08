@@ -10,6 +10,7 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Audio STUFS","folderPath":"folders/Audio STUFS.yy","name":"Audio STUFS","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
@@ -27,6 +28,7 @@
     {"id":{"name":"GameEngine","path":"objects/GameEngine/GameEngine.yy",},},
     {"id":{"name":"Orb","path":"objects/Orb/Orb.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"id":{"name":"match1","path":"sounds/match1/match1.yy",},},
     {"id":{"name":"background_temp","path":"sprites/background_temp/background_temp.yy",},},
     {"id":{"name":"ball_s","path":"sprites/ball_s/ball_s.yy",},},
     {"id":{"name":"cannon_s","path":"sprites/cannon_s/cannon_s.yy",},},
