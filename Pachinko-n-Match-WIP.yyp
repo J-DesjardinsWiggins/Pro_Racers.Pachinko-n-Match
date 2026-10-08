@@ -24,6 +24,7 @@
   "resources":[
     {"id":{"name":"Ball","path":"objects/Ball/Ball.yy",},},
     {"id":{"name":"Cannon","path":"objects/Cannon/Cannon.yy",},},
+    {"id":{"name":"GameEngine","path":"objects/GameEngine/GameEngine.yy",},},
     {"id":{"name":"Orb","path":"objects/Orb/Orb.yy",},},
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"background_temp","path":"sprites/background_temp/background_temp.yy",},},

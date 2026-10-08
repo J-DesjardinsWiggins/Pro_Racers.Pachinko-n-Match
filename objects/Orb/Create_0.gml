@@ -9,4 +9,6 @@ frames = {
 	purple: 7
 };
 
+match = false;
+
 image_index = irandom(7);
